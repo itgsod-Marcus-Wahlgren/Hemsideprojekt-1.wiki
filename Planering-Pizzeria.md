@@ -6,8 +6,11 @@ Personerna som kommer att använda sidan kommer vara mellan 16-64 år gamla, det
 
 Anledningen till att folk ska besöka hemsidan är för att ta reda på deras priser, platser, öppettider, maträtter, beställa mat, kunna kontakta dem som jobbar där, boka bord och få reda på hur pizzerian ser ut.
 
-Persona1: Bertil Hansson 
+### Persona1:
+Bertil Hansson är en 46 årig man som har en familj på 8 personer, han jobbar för tillfället väldigt mycket för att försöka försörja familjen men med tanke på att han jobbar som städare så får han inte bra betalt, det gör så han måste jobba mer än vanliga personer vilket leder till att han har svårt att vara med sin familj men gör så gott han kan för att vara det. Snart är det dock tid för hans födelsedag då han hade tänkt att ta med sig hela familjen och spendera tid med dem på något ställe.
 
+### Scenario Bertil Hansson:
+Bertil har äntligen planerat klart 
 
 
 
