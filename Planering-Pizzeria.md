@@ -14,12 +14,19 @@ Magnus Larsson är en ung man som är på 24 bast. Han har precis fått en flick
 ***
 
 ### Persona 3:
-Piotr Kalashnikov är en 18-årig student som gillar att äta ute, speciellt på pizzerior med snabb och goda mat. 
+Piotr Kalashnikov är en 18-årig student som gillar att äta ute, han har väldigt svårt att  speciellt på pizzerior med snabb och goda mat. 
 ***
 
 
 ### Scenario Bertil Hansson:
-Bertil har äntligen planerat klart födelsedagen för sin fru då han hade tänkt att boka platser på pizzeria Tranan för en hel familj på 8 personer som då kan vara 
+Bertil har äntligen planerat klart födelsedagen för sin fru då han hade tänkt att boka platser på pizzeria Tranan för en hel familj på 8 personer, han hade väldigt svårt att hitta en pizzeria som det gick att boka på men han hade hört om pizzeria Tranan som har en hemsida där du kan boka platser på. Bertil fick även se hur pizzerian såg ut och vilka bord som var lediga så han tog bord som inte var så mycket i centrumet av pizzerian så han inte skulle störa alla andra så mycket med sina 8 barn.
+***
+### Scenario Piotr Kalashnikov:
+Piotr Kalashnikov har väldigt brotom då han måste hem snabbt och plugga till ett prov som han måste bli klar med imorgon, han har inte tid att laga någon mat och bor bara 2 minuter till pizzeria Tranan. Han bestämmer sig för att beställa färdig mat där men inser att han är väldigt sent ute att beställa då klockan är 20:35, då kommer han på att han kan gå in på deras hemsida för att titta upp deras öppentider men även beställa därifrån. Han upptäckte att Tranan fortfarande var öppet så han beställde mat för att sedan kunna gå ner och hämta maten.
+***
+### Scenario Magnus Larsson:
+Magnus ska snart på sin dejt, dock så försöker han fortfarande att hitta en pizzeria eller resturang som passar till hans budget så han skulle behöva veta priser innan han går dit, han skulle även vilja kontakta personalen som jobbar där och titta om dem kan göra något speciellt för Magnus dejt. Det visade sig att priserna passade honom men även att personalen kunde göra något extra för Magnus dejt.
+
 
 
 
