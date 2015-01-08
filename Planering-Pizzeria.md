@@ -27,8 +27,12 @@ Piotr Kalashnikov har väldigt brotom då han måste hem snabbt och plugga till 
 ### Scenario Magnus Larsson:
 Magnus ska snart på sin dejt, dock så försöker han fortfarande att hitta en pizzeria eller resturang som passar till hans budget så han skulle behöva veta priser innan han går dit, han skulle även vilja kontakta personalen som jobbar där och titta om dem kan göra något speciellt för Magnus dejt. Det visade sig att priserna passade honom men även att personalen kunde göra något extra för Magnus dejt.
 
-### 1.4 Crap
-Vi kommer att använda oss utav crap då vi kommer att få dem som använder sidan till att fokusera på det viktiga som finns på vår sida men även så dem fokuserar mindre på det oviktiga, det kommer att finnas större mer viktig text som du kommer märka av direkt men även mindre text som inte blir lika viktig att lägga märke till 
+### 1.4 Crap, Rule of thirds & Målgruppsanpassning 
+Vi kommer att använda oss utav crap då vi kommer att få dem som använder sidan till att fokusera på det viktiga som finns på vår sida då vi kommer att använda oss mycket röd färg för att få bra fokus på det viktiga. Vi kommer även använda en annan färg på mindre viktiga texter/bilder så det inte tar fokusen av det viktiga, det kommer att finnas större mer viktig text som du kommer märka av direkt men även mindre text som inte blir lika viktig att lägga märke till men som då kommer finnas där.
+
+Den mer viktiga texten men även bilderna och texten kommer att följa rule of thirds vilket då innebär att man märker direkt det som man ska fokusera på först vilket gör en text mer viktig eller en bild mer intressant.
+
+Det som gör vår sida anpassad till målgruppen är att den är lätt att hitta på, men även erbjuder lockande bilder på maten som målgruppen är ute efter men den är även helt anpassad för att alla scenarior ska fungera att använda på sidan.   
 
 
 
