@@ -32,10 +32,12 @@ Vi kommer att använda oss utav crap då vi kommer att få dem som använder sid
 
 Den mer viktiga texten men även bilderna och texten kommer att följa rule of thirds vilket då innebär att man märker direkt det som man ska fokusera på först vilket gör en text mer viktig eller en bild mer intressant.
 
-Det som gör vår sida anpassad till målgruppen är att den är lätt att hitta på, men även erbjuder lockande bilder på maten som målgruppen är ute efter men den är även helt anpassad för att alla scenarior ska fungera att använda på sidan.   
+Det som gör vår sida anpassad till målgruppen är att den är lätt att hitta på, men även erbjuder lockande bilder på maten som målgruppen är ute efter men den är även helt anpassad för att alla scenarior ska fungera att använda på sidan.
 
-
-
+![](https://raw.githubusercontent.com/itgsod-Marcus-Wahlgren/Hemsideprojekt-1/master/Img/Boka.png)
+![](https://raw.githubusercontent.com/itgsod-Marcus-Wahlgren/Hemsideprojekt-1/master/Img/Kontakta.png)
+![](https://raw.githubusercontent.com/itgsod-Marcus-Wahlgren/Hemsideprojekt-1/master/Img/Meny.png)
+![](https://raw.githubusercontent.com/itgsod-Marcus-Wahlgren/Hemsideprojekt-1/master/Img/Start_sida.png)
 
 
 
