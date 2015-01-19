@@ -1,8 +1,8 @@
 ### 1.1 Kundbeskrivning
-Vår kund är en pizzeria ägare som vill ha hjälp att bygga en hemsida för sin pizzeria.
+Vår kund är en pizzeria ägare som vill ha hjälp att bygga en hemsida för sin pizzeria, Tranan.
 ***
 ### 1.2 Målgrupp, Personas och Scenarios
-Personerna som kommer att använda sidan kommer vara mellan 16-64 år gamla, det som dem har gemensamt är att alla vet hur man använder sig utav internet själva, alla är intresserade utav pizzerians maträtter, de flesta mellan åldrarna 16-30 går dit för sällskapen med kompisar men även dejter, familjer brukar åka dit för att äta något simpelt, många äter där för att dem inte orkar laga mat hemma.
+Personerna som kommer att använda sidan kommer vara mellan 16-64 år gamla, det som dem har gemensamt är att alla vet hur man använder sig utav internet själva, alla är intresserade utav pizzerians maträtter, de flesta mellan åldrarna 16-30 går dit för sällskapet med kompisar men även dejter, familjer brukar åka dit för att äta något simpelt, många äter där för att dem inte orkar laga mat hemma.
 
 Anledningen till att folk ska besöka hemsidan är för att ta reda på deras priser, platser, öppettider, maträtter, beställa mat, kunna kontakta dem som jobbar där, boka bord och få reda på hur pizzerian ser ut.
 ***
@@ -33,6 +33,9 @@ Vi kommer att använda oss utav crap då vi kommer att få dem som använder sid
 Den mer viktiga texten men även bilderna och texten kommer att följa rule of thirds vilket då innebär att man märker direkt det som man ska fokusera på först vilket gör en text mer viktig eller en bild mer intressant.
 
 Det som gör vår sida anpassad till målgruppen är att den är lätt att hitta på, men även erbjuder lockande bilder på maten som målgruppen är ute efter men den är även helt anpassad för att alla scenarior ska fungera att använda på sidan.
+
+Feedback av Joachim Törnqvist och Thomas Westerlund:
+Personas skulle kunna bli mer utförliga. Målets ålder är lite för hög enligt mig, jag tror att personer som är yngre än 16 kommer att besöka sidan, enkelt att fixa. CRAP verkar någorlunda utförligt gjord, Bra jobbat!
 
 ![](https://raw.githubusercontent.com/itgsod-Marcus-Wahlgren/Hemsideprojekt-1/master/Img/Boka.png)
 ![](https://raw.githubusercontent.com/itgsod-Marcus-Wahlgren/Hemsideprojekt-1/master/Img/Kontakta.png)
