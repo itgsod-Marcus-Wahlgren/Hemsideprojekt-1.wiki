@@ -2,7 +2,7 @@
 Vår kund är en pizzeria ägare som vill ha hjälp att bygga en hemsida för sin pizzeria, Tranan.
 ***
 ### 1.2 Målgrupp, Personas och Scenarios
-Personerna som kommer att använda sidan kommer vara mellan 8-64 år gamla, det som dem har gemensamt är att alla vet hur man använder sig utav internet själva, alla är intresserade utav pizzerians maträtter, de flesta mellan åldrarna 8-30 går dit för sällskapet med kompisar men även dejter, familjer brukar åka dit för att äta något simpelt, många äter där för att dem inte orkar laga mat hemma.
+Personerna som kommer att använda sidan kommer att vara mellan 8-64 år gamla, det som dem har gemensamt är att alla vet hur man använder sig utav internet själva, alla är intresserade utav pizzerians maträtter, de flesta mellan åldrarna 8-30 går dit för sällskapet med kompisar men även dejter, familjer brukar åka dit för att äta något simpelt, många äter där för att dem inte orkar laga mat hemma och för att maten är god.
 
 Anledningen till att folk ska besöka hemsidan är för att ta reda på deras priser, platser, öppettider, maträtter, beställa mat, kunna kontakta dem som jobbar där, boka bord och få reda på hur pizzerian ser ut.
 ***
@@ -28,9 +28,9 @@ Piotr Kalashnikov har väldigt bråttom då han måste hem snabbt och plugga til
 Magnus ska snart på sin dejt, dock så försöker han fortfarande att hitta en pizzeria eller resturang som passar till hans budget så han skulle behöva veta priserna innan han går dit, han skulle även vilja kontakta personalen som jobbar där och titta om dem kan göra något speciellt för Magnus dejt. Det visade sig att priserna passade honom och även att personalen kunde göra något extra för Magnus dejt.
 
 ### 1.4 Crap, Rule of thirds & Målgruppsanpassning 
-Vi kommer att använda oss utav CRAP då vi kommer att få dem som använder sidan till att fokusera på det viktiga som finns på vår sida då vi kommer att använda oss mycket röd färg för att få bra fokus på det viktiga. Vi kommer även använda en annan färg på mindre viktiga texter/bilder så det inte tar fokusen av det viktiga, det kommer att finnas större mer viktig text som du kommer märka av direkt men även mindre text som inte blir lika viktig att lägga märke till men som då kommer finnas där.
+Vi kommer att använda oss utav CRAP då vi kommer att få dem som använder sidan till att fokusera på det viktiga som finns på vår sida då vi kommer att använda oss av mycket röd färg för att få bra fokus på det viktiga. Vi kommer även använda en annan färg på mindre viktiga texter/bilder så det inte tar fokusen av det viktiga, det kommer att finnas större och mera viktig text som du kommer märka av direkt men även mindre text som inte blir lika viktig att lägga märke till men som ändå kommer finnas där.
 
-Den mer viktiga texten men även bilderna och texten kommer att följa rule of thirds vilket då innebär att man märker direkt det som man ska fokusera på först vilket gör en text mer viktig eller en bild mer intressant.
+Det mer viktiga texten men även bilderna och texten kommer att följa rule of thirds vilket då innebär att man märker direkt det som man ska fokusera på först vilket gör en text mer viktig eller en bild mer intressant.
 
 Det som gör vår sida anpassad till målgruppen är att den är lätt att hitta på, men även erbjuder lockande bilder på maten som målgruppen är ute efter men den är även helt anpassad för att alla scenarior ska fungera att använda på sidan.
 
