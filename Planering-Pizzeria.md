@@ -7,28 +7,28 @@ Personerna som kommer att använda sidan kommer vara mellan 8-64 år gamla, det 
 Anledningen till att folk ska besöka hemsidan är för att ta reda på deras priser, platser, öppettider, maträtter, beställa mat, kunna kontakta dem som jobbar där, boka bord och få reda på hur pizzerian ser ut.
 ***
 ### Persona 1:
-Bertil Hansson är en 46 årig man som har en familj på 8 personer, han jobbar för tillfället väldigt mycket för att försöka försörja familjen men med tanke på att han jobbar som städare så får han inte bra betalt, det gör så han måste jobba mer än vanliga personer vilket leder till att han har svårt att vara med sin familj men gör så gott han kan för att vara det. Snart är det dock tid för hans fru födelsedag då han hade tänkt att ta med sig hela familjen och spendera tid med dem på något ställe.
+Bertil Hansson är en 46 årig man som har en familj på 8 personer, han jobbar för tillfälligt väldigt mycket för att försöka försörja familjen men med tanke på att han jobbar som städare så får han inte så bra betalt, det gör så att han måste jobba mer än vanliga personer vilket leder till att han har svårt att vara med sin familj, men han gör så gott han kan för att vara det. Snart är det dock tid för hans frus födelsedag då han hade tänkt att ta med sig hela familjen och spendera tid med dem på något ställe.
 ***
 ### Persona 2:
-Magnus Larsson är en ung man som är på 24 bast. Han har precis fått en flickvän och vill överraska henne med en dejt på en populär restaurang. 
+Magnus Larsson är en ung man som är på 24 bast. Han har precis fått en flickvän och vill överraska henne med en dejt på en populär restaurang med bra mat och priser för hans ekonomi. Han vill att det ska bli en fin överraskning så han undrar om man kan få en fin och speciell kväll någonstans.
 ***
 
 ### Persona 3:
-Piotr Kalashnikov är en 18-årig student som gillar att äta ute, han har väldigt svårt att  speciellt på pizzerior med snabb och goda mat. 
+Piotr Kalashnikov är en 18-årig student som gillar och brukar att äta ute väldigt ofta, han brukar alltid ha problem med att äta hemma för att han inte är så bra på att laga mat och hans föräldrar kommer hem sent. Han önskade att han skulle ha en restaurang nära som han kunde beställa mat hos.
 ***
 
 
 ### Scenario Bertil Hansson:
-Bertil har äntligen planerat klart födelsedagen för sin fru då han hade tänkt att boka platser på pizzeria Tranan för en hel familj på 8 personer, han hade väldigt svårt att hitta en pizzeria som det gick att boka på men han hade hört om pizzeria Tranan som har en hemsida där du kan boka platser på. 
+Bertil har äntligen planerat klart födelsedagen för sin fru då han hade tänkt att boka platser på pizzeria Tranan för en hel familj på 8 personer. Han hade väldigt svårt att hitta en pizzeria som det gick att boka på men han hade hört om pizzerian Tranan som har en hemsida där man kan boka platser på. 
 ***
 ### Scenario Piotr Kalashnikov:
-Piotr Kalashnikov har väldigt brotom då han måste hem snabbt och plugga till ett prov som han måste bli klar med imorgon, han har inte tid att laga någon mat och bor bara 2 minuter till pizzeria Tranan. Han bestämmer sig för att beställa färdig mat där men inser att han är väldigt sent ute att beställa då klockan är 20:35, då kommer han på att han kan gå in på deras hemsida för att titta upp deras öppentider men även beställa därifrån. Han upptäckte att Tranan fortfarande var öppet så han beställde mat för att sedan kunna gå ner och hämta maten.
+Piotr Kalashnikov har väldigt bråttom då han måste hem snabbt och plugga till ett prov som han måste bli klar med imorgon, han har inte tid med att laga någon mat och bor bara 2 minuter ifrån pizzerian Tranan. Han bestämmer sig för att beställa färdig mat där men inser att det är väldigt sent ute att beställa då klockan är 20:35, då kommer han på att han kan gå in på deras hemsida för att titta upp deras öppettider och kanske även beställa därifrån. Han upptäckte att Tranan fortfarande var öppet så han beställde mat för att sedan kunna gå ner och hämta maten.
 ***
 ### Scenario Magnus Larsson:
-Magnus ska snart på sin dejt, dock så försöker han fortfarande att hitta en pizzeria eller resturang som passar till hans budget så han skulle behöva veta priser innan han går dit, han skulle även vilja kontakta personalen som jobbar där och titta om dem kan göra något speciellt för Magnus dejt. Det visade sig att priserna passade honom men även att personalen kunde göra något extra för Magnus dejt.
+Magnus ska snart på sin dejt, dock så försöker han fortfarande att hitta en pizzeria eller resturang som passar till hans budget så han skulle behöva veta priserna innan han går dit, han skulle även vilja kontakta personalen som jobbar där och titta om dem kan göra något speciellt för Magnus dejt. Det visade sig att priserna passade honom och även att personalen kunde göra något extra för Magnus dejt.
 
 ### 1.4 Crap, Rule of thirds & Målgruppsanpassning 
-Vi kommer att använda oss utav crap då vi kommer att få dem som använder sidan till att fokusera på det viktiga som finns på vår sida då vi kommer att använda oss mycket röd färg för att få bra fokus på det viktiga. Vi kommer även använda en annan färg på mindre viktiga texter/bilder så det inte tar fokusen av det viktiga, det kommer att finnas större mer viktig text som du kommer märka av direkt men även mindre text som inte blir lika viktig att lägga märke till men som då kommer finnas där.
+Vi kommer att använda oss utav CRAP då vi kommer att få dem som använder sidan till att fokusera på det viktiga som finns på vår sida då vi kommer att använda oss mycket röd färg för att få bra fokus på det viktiga. Vi kommer även använda en annan färg på mindre viktiga texter/bilder så det inte tar fokusen av det viktiga, det kommer att finnas större mer viktig text som du kommer märka av direkt men även mindre text som inte blir lika viktig att lägga märke till men som då kommer finnas där.
 
 Den mer viktiga texten men även bilderna och texten kommer att följa rule of thirds vilket då innebär att man märker direkt det som man ska fokusera på först vilket gör en text mer viktig eller en bild mer intressant.
 
