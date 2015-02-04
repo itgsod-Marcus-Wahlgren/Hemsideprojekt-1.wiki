@@ -42,5 +42,10 @@ Personas skulle kunna bli mer utförliga. Målets ålder är lite för hög enli
 ![](https://raw.githubusercontent.com/itgsod-Marcus-Wahlgren/Hemsideprojekt-1/master/Img/Meny.png)
 ![](https://raw.githubusercontent.com/itgsod-Marcus-Wahlgren/Hemsideprojekt-1/master/Img/Start_sida.png)
 
+### 3.1 Utvärdering
+Jag tycker att det har varit roligt att jobba med det här projektet även då vi har stött på ett antal problem. Det blev en väldigt trög start då jag var ensam flera veckor i rad och blev tvungen att hitta på något själv för att kunna börja jobba i tid för att hinna bli klar, men när jag väl började med att jobba med koden så blev det betydligt roligare då jag började förstå mer och mer om hur all typ av kod fungerade. När jag hade lyckats komma en bra bit så kom han jag jobbade med tbx (Fuat) då fördelade vi arbetet så båda kunde göra något med det vi hade kvar att göra.
+
+Jag tycker personligen att det här var ett roligt arbete att jobba med och kan tänka mig att göra något sådant igen i framtiden men försöka på något mer avancerat då jag själv tycker att jag förstår själva basic koderna man behöver kunna för att göra en hemsida med.
+
 
 
